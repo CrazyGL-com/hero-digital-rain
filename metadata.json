@@ -1,0 +1,222 @@
+{
+  "name": "Digital Rain Curtain",
+  "slug": "digital-rain",
+  "version": 1,
+  "description": "Depth-stacked vertical streams of glowing glyphs cascade downward \u2014 abstract characters at different focal layers, with parallax and a soft head glow on each leading character.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "rain",
+    "glyphs",
+    "code",
+    "depth",
+    "glow",
+    "premium"
+  ],
+  "category": "Premium",
+  "featured": true,
+  "poster": "/images/heroes/digital-rain.png",
+  "install": {
+    "package": "@crazygl/hero-digital-rain"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1100,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": true,
+    "usesWebGL": false,
+    "pointerTracking": true,
+    "resizeTracking": true,
+    "interactive": true,
+    "supportsTransparency": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer",
+      "none"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "contentType",
+            "label": "Content Type",
+            "type": "select",
+            "default": "heading",
+            "options": [
+              {
+                "label": "Heading",
+                "value": "heading"
+              },
+              {
+                "label": "Two Columns",
+                "value": "two-columns"
+              },
+              {
+                "label": "Custom",
+                "value": "custom"
+              }
+            ]
+          },
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "text",
+            "default": "The signal.",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "subheading",
+            "label": "Subheading",
+            "type": "textarea",
+            "default": "Streams of glyphs pouring down through depth \u2014 the elegant cousin of code rain.",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "column1",
+            "label": "Column 1",
+            "type": "node",
+            "default": "<h2>Three focal layers</h2><p>Far/mid/near columns drift at different speeds for parallax.</p>",
+            "showWhen": {
+              "contentType": "two-columns"
+            }
+          },
+          {
+            "id": "column2",
+            "label": "Column 2",
+            "type": "node",
+            "default": "<h2>Glyph mix</h2><p>Greek, Katakana, math symbols and code marks.</p>",
+            "showWhen": {
+              "contentType": "two-columns"
+            }
+          },
+          {
+            "id": "content",
+            "label": "Content",
+            "type": "node",
+            "default": "<h1>The signal.</h1>",
+            "showWhen": {
+              "contentType": "custom"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Background",
+        "fields": [
+          {
+            "id": "transparent",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false,
+            "description": "Drop the dark backdrop so the rain drips over the page bg."
+          },
+          {
+            "id": "backgroundColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#03060c",
+            "showWhen": {
+              "transparent": false
+            }
+          }
+        ]
+      },
+      {
+        "label": "Rain",
+        "fields": [
+          {
+            "id": "headColor",
+            "label": "Head colour",
+            "type": "color",
+            "default": "#e8ffe6"
+          },
+          {
+            "id": "trailColor",
+            "label": "Trail colour",
+            "type": "color",
+            "default": "#3effb6"
+          },
+          {
+            "id": "accentColor",
+            "label": "Accent colour",
+            "type": "color",
+            "default": "#5cf2ff"
+          },
+          {
+            "id": "columnDensity",
+            "label": "Column density",
+            "type": "slider",
+            "default": 1,
+            "min": 0.4,
+            "max": 2,
+            "step": 0.05,
+            "description": "Higher = more columns per layer."
+          },
+          {
+            "id": "fontSize",
+            "label": "Glyph size",
+            "type": "slider",
+            "default": 16,
+            "min": 10,
+            "max": 28,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "fallSpeed",
+            "label": "Fall speed",
+            "type": "slider",
+            "default": 1,
+            "min": 0.2,
+            "max": 2.5,
+            "step": 0.05
+          },
+          {
+            "id": "glow",
+            "label": "Head glow",
+            "type": "slider",
+            "default": 1,
+            "min": 0,
+            "max": 2,
+            "step": 0.05
+          },
+          {
+            "id": "depthBlur",
+            "label": "Depth blur",
+            "type": "slider",
+            "default": 0.7,
+            "min": 0,
+            "max": 1.5,
+            "step": 0.01,
+            "description": "Background layers get softer; near layer stays sharp."
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "headingFontFamily",
+            "label": "Heading Font",
+            "type": "font",
+            "default": "Inherit",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
