@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-digital-rain",
-	"version": "0.1.0",
-	"description": "Digital Rain Curtain — depth-stacked streams of glowing glyphs.",
+	"version": "0.1.1",
+	"description": "Digital Rain Curtain — Depth-stacked vertical streams of glowing glyphs cascade downward — abstract characters at different focal layers, with parallax and a soft head glow on each leading character. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,30 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"rain",
+		"glyphs",
+		"code",
+		"depth",
+		"glow",
+		"premium",
+		"digital-rain",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-digital-rain/issues"
 	}
 }
